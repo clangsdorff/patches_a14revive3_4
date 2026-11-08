@@ -3,3 +3,5 @@
 *.apk* binary
 *.part_aa binary
 *.part_ab binary
+*.so binary
+*.img binary
